@@ -1,0 +1,31 @@
+v1.0 - intial release for 8.1. very complicated step
+
+v1.0.1 - fixed weather tile (large only) - still has the most complicated step
+
+v1.2.9600 - games app with ui,international ticker support - still has the most i-cant-fucking-take-this-anymore-i-quit-trying-to-set-up-retiled type of guide
+
+v2.0.9600 - 5 hours worth of complicated steps saved and so much more!
+
+THE BUTTERFLY STRIKES BACK ONCE AGAIN!!!
+
+ahem
+
+real msn apis has been added,actual accuweather,working windows 8.1 blue 9431 apps (news,finance and weather)
+
+you might have to sacrifice bing (the search engine if your main browse has it on) for this one since bing weather uses it
+
+and also era accurate games app is back!!
+
+v2.3.9600
+
+msn news,finance and weather is working now too
+
+removed b9431 apps due to them taking up a lot of space
+
+health and fitness ui is added too
+
+also an easier setup
+
+you might need to uninstall python 3.13 or any version first before using v3.10.11
+
+hid most of the required files to save some space and launch the script easier/removed useless python file

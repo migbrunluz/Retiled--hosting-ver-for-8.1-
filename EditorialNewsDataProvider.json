@@ -1,0 +1,812 @@
+﻿{
+    "clusters": [
+        {
+            "hero": {
+                "content": {
+                    "abstract": "{finance_article_title}",
+                    "byline": "{provider_name}",
+                    "headline": "{first_finance_article}",
+                    "publicationDate": {
+                        "published": {
+                            "utctime": "{published_first_finance_article}"
+                        }
+                    },
+                    "source": {
+                        "favicon": "{favicon_url}",
+                        "name": "{provider_name}"
+                    }
+                },
+                "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance1\u0026market=en-US",
+                "heroImage": {
+                    "anchorPoint": "Middle",
+                    "headerFont": "Light",
+                    "image": {
+                        "altText": "{finance_article_title}",
+                        "attribution": "{attribution}",
+                        "caption": "{finance_article_title}, {provider_name}",
+                        "images": [
+                            {
+                                "height": 768,
+                                "name": "original",
+                                "url": "{finance_article_image_url}",
+                                "width": 1190
+                            },
+                            {
+                                "height": 150,
+                                "name": "semanticZoom",
+                                "url": "{finance_article_image_url}",
+                                "width": 310
+                            },
+                            {
+                                "height": 154,
+                                "name": "lowRes",
+                                "url": "{finance_article_image_url}",
+                                "width": 238
+                            }
+                        ]
+                    }
+                }
+            },
+            "lastModified": {
+                "utctime": "{last_modified_article_1}"
+            },
+            "type": "Hero"
+        },
+        {
+            "entityList": {
+                "categoryName": "Top Stories",
+                "collectionId": "rt_Business",
+                "entities": [
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_1}",
+                            "byline": "{msn_article_provider1}",
+                            "headline": "{business_title_1}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_2}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance2\u0026market=en-US",
+                        "templateClass": "C"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_2}",
+                            "byline": "{msn_article_provider2}",
+                            "headline": "{business_title_2}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_3}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider2}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance3\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_3}",
+                            "headline": "{business_title_3}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_4}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider3}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268442766\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_4}",
+                            "headline": "{business_title_4}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_5}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider4}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=video\u0026contentId=Finance4",
+                        "templateClass": "V"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_5}",
+                            "headline": "{business_title_5}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_6}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider5}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance5\u0026market=en-US",
+                        "templateClass": "C"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_6}",
+                            "byline": "{msn_article_provider}",
+                            "headline": "{business_title_6}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_7}"
+                                }
+                            },
+                            "source": {}
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance6\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_7}",
+                            "byline": "{msn_article_provider}",
+                            "headline": "{business_title_7}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_8}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider6}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance7\u0026market=en-US",
+                        "templateClass": "A"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_8}",
+                            "byline": "{msn_article_provider7}",
+                            "headline": "{business_title_8}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_9}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider7}."
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance8\u0026market=en-US",
+                        "templateClass": "A"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_9}",
+                            "headline": "{business_title_9}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_10}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider8}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance9\u0026market=en-US",
+                        "templateClass": "A"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_10}",
+                            "byline": "{msn_article_provider9}",
+                            "headline": "{business_title_10}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_11}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider9}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance10\u0026market=en-US",
+                        "templateClass": "C"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_11}",
+                            "byline": "{msn_article_provider10}",
+                            "headline": "{business_title_11}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_12}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider10}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance11\u0026market=en-US",
+                        "templateClass": "A"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_12}",
+                            "byline": "{msn_article_provider11}",
+                            "headline": "{business_title_12}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_13}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider11}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance12\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_13}",
+                            "headline": "{business_title_13}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_14}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider12}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=video\u0026contentId=Finance13",
+                        "templateClass": "V"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_14}",
+                            "byline": "{byline}",
+                            "headline": "{business_title_14}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_15}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider13}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance14\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_15}",
+                            "byline": "{byline}",
+                            "headline": "{business_title_15}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_16}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider14}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance15\u0026market=en-US",
+                        "templateClass": "C"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_16}",
+                            "byline": "{byline}",
+                            "headline": "{business_title_16}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_17}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider15}."
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance16\u0026market=en-US",
+                        "templateClass": "C"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_17}",
+                            "byline": "{byline}",
+                            "headline": "{business_title_17}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_18}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider16}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance17\u0026market=en-US",
+                        "templateClass": "A"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_18}",
+                            "byline": "{byline}",
+                            "headline": "{business_title_18}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_19}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider17}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance18\u0026market=en-US",
+                        "templateClass": "A"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_19}",
+                            "byline": "By {byline}",
+                            "headline": "{business_title_19}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_20}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider18}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance19\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_20}",
+                            "byline": "{byline}",
+                            "headline": "{business_title_20}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_21}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider19}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance20\u0026market=en-US",
+                        "templateClass": "H"
+                    },
+                    {
+                        "content": "{business_abstract_21}",
+                        "byline": "{byline}",
+                        "headline": "{business_title_21}",
+                        "publicationDate": {
+                            "published": {
+                                "utctime": "{last_modified_article_22}"
+                            }
+                        },
+                        "source": {
+                            "name": "{msn_article_provider20}"
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance21\u0026market=en-US",
+                        "templateClass": "A"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_22}",
+                            "byline": "{byline}",
+                            "headline": "{business_title_22}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_23}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider21}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance22\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_23}",
+                            "headline": "{business_title_23}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_24}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider22}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance23\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_24}",
+                            "byline": "{byline}",
+                            "headline": "{business_title_24}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_25}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider23}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance24\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_25}",
+                            "byline": "{byline}",
+                            "headline": "{business_abstract_25}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_26}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider24}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance25\u0026market=en-US",
+                        "templateClass": "B"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_26}",
+                            "byline": "By {byline}",
+                            "headline": "{business_abstract_26}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_27}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider25}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance26\u0026market=en-US",
+                        "templateClass": "A"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_27}",
+                            "byline": "{msn_article_provider}",
+                            "headline": "{business_title_27}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_28}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider26}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance27\u0026market=en-US",
+                        "templateClass": "H"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{business_abstract_28}",
+                            "byline": "{msn_article_provider}",
+                            "headline": "{business_title_28}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{last_modified_article_29}"
+                                }
+                            },
+                            "source": {
+                                "name": "{msn_article_provider27}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=Finance28\u0026market=en-US",
+                        "templateClass": "B"
+                    }
+                ]
+            },
+            "lastModified": {
+                "utctime": "{last_modified_entity_1}"
+            },
+            "type": "EntityList"
+        },
+        {
+            "entityList": {
+                "categoryName": "Money",
+                "collectionId": "fn_MoneyToday",
+                "entities": [
+                    {
+                        "content": {
+                            "abstract": "{money_abstract1}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_title1}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published}"
+                                },
+                                "updated": {
+                                    "utctime": "{updated}"
+                                }
+                            },
+                            "source": {
+                                "name":  "{money_provider}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268363433\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract2}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_title2}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published2}"
+                                },
+                                "updated": {
+                                    "utctime": "{updated}"
+                                }
+                            },
+                            "source": {
+                                "name":  "{money_provider2}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268377054\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract3}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_title3}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published3}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider3}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268381558\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract4}",
+                            "byline": "{source}",
+                            "headline": "{money_title4}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published4}"
+                                },
+                                "updated": {
+                                    "utctime": "{updated4}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider4}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268421643\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract5}",
+                            "byline": "Taxes",
+                            "headline": "{money_title5}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published5}"
+                                },
+                                "updated": {
+                                    "utctime": "{updated5"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider5}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268368620\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract6}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_title6}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime":  "{published6}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider6}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268353846\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract7}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_title7}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published7}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider7}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268380620\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract8}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_title8}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published8}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider8}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268123676\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract9}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_title9}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published9}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider9}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268184566\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract10}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_title10}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published10}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider10}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268162044\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract11}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_title11}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published11}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider11}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268113384\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract12}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_abstract12}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published12}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider12}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=267674266\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract13}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_abstract13}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published13}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider13}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268194224\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract14}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_abstract14}",
+                            "publicationDate": {
+                                "published": {
+                                    "utctime": "{published14}"
+                                }
+                            },
+                            "source": {
+                                "name": "{money_provider14}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=267753052\u0026market=en-US",
+                        "templateClass": "M"
+                    },
+                    {
+                        "content": {
+                            "abstract": "{money_abstract15}",
+                            "byline": "Retiled: Money (MSN)",
+                            "headline": "{money_abstract15}",
+                            "source": {
+                                "name": "{money_provider15}"
+                            }
+                        },
+                        "destination": "//application/view?entitytype=article\u0026pageId=0\u0026contentId=268128753\u0026market=en-US",
+                        "templateClass": "M"
+                    }
+                ]
+            },
+            "lastModified": {
+                "utctime": "{last_modified_final_article}"
+            },
+            "type": "EntityList"
+        }
+    ],
+    "lastModified": {
+        "utctime": "{last_modified_allnews}"
+    },
+    "version": 1
+}

@@ -1,0 +1,792 @@
+﻿{
+    "Mov": [
+        {
+            "A": [
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "PETROBRAS PN",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "PETR4",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "PETR4.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "PETROBRAS PN"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "PETROBRAS PN"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "MRV ON NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "MRVE3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "MRVE3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "MRV ON NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "MRV ON NM"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "PETROBRAS ON",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "PETR3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "PETR3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "PETROBRAS ON"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "PETROBRAS ON"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "BMFBOVESPA ON NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "BVMF3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "BVMF3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "BMFBOVESPA ON NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "BMFBOVESPA ON NM"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "SID NACIONALON",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "CSNA3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "CSNA3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "SID NACIONALON"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "SID NACIONALON"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "BRADESCO ON ES N1",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "BBDC3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "BBDC3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "BRADESCO ON ES N1"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "BRADESCO ON ES N1"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "VALE ON N1",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "VALE3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "VALE3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "VALE ON N1"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "VALE ON N1"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "BRASIL ON NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "BBAS3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "BBAS3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "BRASIL ON NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "BRASIL ON NM"
+                        }
+                    ]
+                }
+            ],
+            "G": [
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "JBS ON NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "JBSS3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "JBSS3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "JBS ON NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "JBS ON NM"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "AES ELPA ON",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "AELP3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "AELP3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "AES ELPA ON"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "AES ELPA ON"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "APPLE DRN MB",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "AAPL11B",
+                    "Eqx": "BSP",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "AAPL11B.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "APPLE DRN MB"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "APPLE DRN MB"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "TUPY ON EB",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "TUPY3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "TUPY3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "TUPY ON EB"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "TUPY ON EB"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "METAL LEVE ON EBG NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "LEVE3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "LEVE3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "METAL LEVE ON EBG NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "METAL LEVE ON EBG NM"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "MARFRIG ON NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "MRFG3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "MRFG3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "MARFRIG ON NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "MARFRIG ON NM"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "AREZZO CO ON ED NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "ARZZ3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "ARZZ3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "AREZZO CO ON ED NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "AREZZO CO ON ED NM"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "BR PHARMA ON NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "BPHA3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_date}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "BPHA3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "BR PHARMA ON NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "BR PHARMA ON NM"
+                        }
+                    ]
+                }
+            ],
+            "L": [
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "MRV ON NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "MRVE3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_update}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "MRVE3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "MRV ON NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "MRV ON NM"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "USIMINAS ON EB N1",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "USIM3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_update}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "USIM3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "USIMINAS ON EB N1"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "USIMINAS ON EB N1"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "BRASKEM ON N1",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "BRKM3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_update}",
+                    "Lp": "{last_price",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "BRKM3",
+                    "Typ": "0",
+                    "V": 19200,
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "BRASKEM ON N1"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "BRASKEM ON N1"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "RANDON PART ON EDB N1",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "RAPT3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_update}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "RAPT3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "RANDON PART ON EDB N1"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "RANDON PART ON EDB N1"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "BR PROPERT ON NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "BRPR3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_update}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "BRPR3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "BR PROPERT ON NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "BR PROPERT ON NM"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_percent}",
+                    "Cmp": "LOJAS MARISAON NM",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "AMAR3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_update}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "AMAR3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "LOJAS MARISAON NM"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "LOJAS MARISAON NM"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_price}",
+                    "Cmp": "SARAIVA LIVRON N2",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "SLED3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_update}",
+                    "Lp": "{last_price}",
+                    "Lt": "{last_time}",
+                    "St": "1",
+                    "Sym": "SLED3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "SARAIVA LIVRON N2"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "SARAIVA LIVRON N2"
+                        }
+                    ]
+                },
+                {
+                    "Ch": "{change}",
+                    "Chp": "{change_price}",
+                    "Cmp": "OI ON",
+                    "E1": "56",
+                    "E2": "BSP",
+                    "Eqsm": "OIBR3",
+                    "Eqx": "BSP",
+                    "It": "Equity",
+                    "Ld": "{last_update}",
+                    "Lp": "{last_price}",
+                    "Lt": "last_time}",
+                    "St": "1",
+                    "Sym": "OIBR3.SA",
+                    "Typ": "0",
+                    "V": "{volume}",
+                    "cmpLang": [
+                        {
+                            "d": true,
+                            "l": "en",
+                            "v": "OI ON"
+                        },
+                        {
+                            "l": "pt",
+                            "v": "OI ON"
+                        }
+                    ]
+                }
+            ],
+            "X": "56.1.MSTATS_ALL_MS"
+        }
+    ],
+    "Rtd": [
+        {
+            "Ch": "{change}",
+            "Chp": "{change_percent}",
+            "Cmp": "IBOVESPA",
+            "Dh": "{day_high}",
+            "Dl": "{day_low}",
+            "E1": "56",
+            "E2": "56",
+            "Eqsm": "^BVSP",
+            "Ld": "{last_update}",
+            "Lp": "{low_price}",
+            "Lt": "20:38:28",
+            "St": "10",
+            "Sym": "^BVSP",
+            "Typ": "0",
+            "Yh": 63472.55,
+            "Yl": 55125.56,
+            "avgV": 0,
+            "cmpLang": [
+                {
+                    "d": true,
+                    "l": "en",
+                    "v": "IBOVESPA"
+                },
+                {
+                    "l": "pt",
+                    "v": "IBOVESPA"
+                }
+            ],
+            "Dy": "",
+            "Mc": "",
+            "Op": "{open_price}",
+            "Pe": "",
+            "Pp": "{previous_close}",
+            "Vp": 0,
+            "tz": "BRT",
+            "utcOff": "UTC-03:00"
+        },
+        {
+            "Ch": "{change}",
+            "Chp": "{change_percent}",
+            "Cmp": "IBRX BRASIL",
+            "Cts": 101,
+            "Dh": "{day_high}",
+            "Dl": "{day_low}",
+            "E1": "56",
+            "E2": "56",
+            "Eqsm": "IBXX",
+            "Ld": "{last_update}",
+            "Lp": "{low_price}",
+            "Lt": "{last_time}",
+            "St": "10",
+            "Sym": "IBRX.SA",
+            "Typ": "0",
+            "Yh": "{year_high}",
+            "Yl": "{year_low}",
+            "avgV": 0,
+            "cmpLang": [
+                {
+                    "d": true,
+                    "l": "en",
+                    "v": "IBRX BRASIL"
+                },
+                {
+                    "l": "pt",
+                    "v": "IBRX BRASIL"
+                }
+            ],
+            "Dy": "",
+            "Mc": "",
+            "Op": "{open_price}",
+            "Pe": "",
+            "Pp": "{previous_close}",
+            "Vp": 0,
+            "tz": "BRT",
+            "utcOff": "UTC-03:00"
+        }
+    ],
+    "Wl": {
+        "MFs": null,
+        "Stks": [
+            {
+                "Ch": "{change}",
+                "Chp": "{change_percent}",
+                "Cmp": "PETROBRAS ON",
+                "E1": "56",
+                "E2": "BSP",
+                "Eqsm": "PETR3",
+                "Lp": "{low_price}",
+                "St": "1",
+                "Sym": "PETR3.SA",
+                "Typ": "0",
+                "V": "{volume}",
+                "cmpLang": [
+                    {
+                        "d": true,
+                        "l": "en",
+                        "v": "PETROBRAS ON"
+                    },
+                    {
+                        "l": "pt",
+                        "v": "PETROBRAS ON"
+                    }
+                ]
+            }
+        ]
+    }
+}

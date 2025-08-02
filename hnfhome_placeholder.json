@@ -1,0 +1,2588 @@
+﻿{
+  "clusters": [
+    {
+      "entityList": {
+        "categoryName": "Get Started",
+        "collectionId": "HnF_Getting_Started",
+        "entities": [
+          {
+            "entityType": "Entity",
+            "content": {
+              "abstract": "{description1}",
+              "headline": "{title1}",
+              "source": {}
+            },
+            "destination": "//application/view?entitytype=pano&panoid=0"
+          },
+          {
+            "entityType": "Entity",
+            "content": {
+              "abstract": "{description2}",
+              "byline": "{byline2}",
+              "headline": "{title2}",
+              "source": {}
+            },
+            "destination": "//application/view?entitytype=video&contentId=AA1DK9i&market=en-us"
+          },
+          {
+            "entityType": "Entity",
+            "content": {
+              "abstract": "{description3}",
+              "byline": "{byline3}",
+              "headline": "{title3}",
+              "source": {}
+            },
+            "destination": "//application/view?entitytype=pano&panoid=action_customize"
+          },
+          {
+            "entityType": "Entity",
+            "content": {
+              "abstract": "{description4}",
+              "byline": "{byline4}",
+              "headline": "{title4}",
+              "source": {}
+            },
+            "destination": "//application/view?entitytype=pano&panoid=action_dismiss"
+          }
+        ]
+      },
+      "type": "EntityList",
+      "lastModified": {
+        "utctime": 130501072120000000
+      }
+    },
+    {
+      "entityList": {
+        "categoryName": "Next Steps",
+        "collectionId": "HnF_Next_Steps",
+        "entities": [
+          {
+            "entityType": "Entity",
+            "content": {
+              "abstract": "{description5}",
+              "headline": "{title5}",
+              "source": {}
+            },
+            "destination": "http://www.windowsphone.com/en-us/store/app/health-fitness/cbb8c3bd-99e8-4176-ad8c-95ec6a3641c2"
+          },
+          {
+            "entityType": "Entity",
+            "content": {
+              "abstract": "{description6}",
+              "headline": "{title6}",
+              "source": {}
+            },
+            "destination": "//application/view?entitytype=pano&panoid=health_tracker"
+          },
+          {
+            "entityType": "Entity",
+            "content": {
+              "abstract": "{description7}",
+              "headline": "{title7}",
+              "source": {}
+            },
+            "destination": "//application/view?entitytype=pano&panoid=symptom_checker"
+          },
+          {
+            "entityType": "Entity",
+            "content": {
+              "abstract": "{description8}",
+              "headline": "{title8}",
+              "source": {}
+            },
+            "destination": "http://go.microsoft.com/fwlink/?LinkID=317745"
+          },
+          {
+            "entityType": "Entity",
+            "content": {
+              "abstract": "{description9}",
+              "headline": "{title9}",
+              "source": {}
+            },
+            "destination": "//application/view?entitytype=pano&panoid=action_feedback"
+          }
+        ]
+      },
+      "type": "EntityList",
+      "lastModified": {
+        "utctime": 130542176770000000
+      }
+    },
+    {
+      "entityList": {
+        "categoryName": "MultiHero",
+        "collectionId": "HealthAndFitness_MultiHero",
+        "entities": [
+          {
+            "templateClass": "A",
+            "entityType": "Hero",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description10}",
+              "byline": "{byline10}",
+              "headline": "{title10}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time10}"
+                },
+                "updated": {
+                  "utctime": "{updated_time10}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url10}",
+                "name": "{provider_name10}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJaxNl&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "",
+                "attribution": "{attribution10}",
+                "caption": "",
+                "images": [
+                  {
+                    "height": 2804,
+                    "url": "{img_url10_0}",
+                    "width": 4206,
+                    "heroFocalPoint": {
+                      "x": 3105,
+                      "y": 834
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url10_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 229,
+                      "y": 45
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 561,
+                    "url": "{img_url10_2}",
+                    "width": 841,
+                    "heroFocalPoint": {
+                      "x": 621,
+                      "y": 167
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          },
+          {
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description11}",
+              "byline": "{byline11}",
+              "headline": "{title11}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time11}"
+                },
+                "updated": {
+                  "utctime": "{updated_time11}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url11}",
+                "name": "{provider_name11}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJb3Kv&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "",
+                "attribution": "{attribution11}",
+                "caption": "",
+                "images": [
+                  {
+                    "height": 2804,
+                    "url": "{img_url11_0}",
+                    "width": 4206,
+                    "heroFocalPoint": {
+                      "x": 2019,
+                      "y": 1332
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url11_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 149,
+                      "y": 71
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 561,
+                    "url": "{img_url11_2}",
+                    "width": 841,
+                    "heroFocalPoint": {
+                      "x": 404,
+                      "y": 266
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          },
+          {
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description12}",
+              "byline": "{byline12}",
+              "headline": "{title12}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time12}"
+                },
+                "updated": {
+                  "utctime": "{updated_time12}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url12}",
+                "name": "{provider_name12}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJaA9y&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "a close up of a sign",
+                "attribution": "{attribution12}",
+                "caption": "",
+                "images": [
+                  {
+                    "height": 619,
+                    "url": "{img_url12_0}",
+                    "width": 1100,
+                    "heroFocalPoint": {
+                      "x": 587,
+                      "y": 335
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url12_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 165,
+                      "y": 81
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 124,
+                    "url": "{img_url12_2}",
+                    "width": 220,
+                    "heroFocalPoint": {
+                      "x": 117,
+                      "y": 67
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          },
+          {
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description13}",
+              "byline": "{byline13}",
+              "headline": "{title13}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time13}"
+                },
+                "updated": {
+                  "utctime": "{updated_time13}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url13}",
+                "name": "{provider_name13}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJ8Yfc&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "",
+                "attribution": "{attribution13}",
+                "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">The first flu you ever had affects your whole life</p>",
+                "images": [
+                  {
+                    "height": 2804,
+                    "url": "{img_url13_0}",
+                    "width": 4206,
+                    "heroFocalPoint": {
+                      "x": 1767,
+                      "y": 1157
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url13_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 130,
+                      "y": 62
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 561,
+                    "url": "{img_url13_2}",
+                    "width": 841,
+                    "heroFocalPoint": {
+                      "x": 353,
+                      "y": 231
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          },
+          {
+            "templateClass": "I",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description14}",
+              "byline": "{byline14}",
+              "headline": "{title14}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time14}"
+                },
+                "updated": {
+                  "utctime": "{updated_time14}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url14}",
+                "name": "{provider_name14}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJ8PJ8&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "a little girl posing for a photo",
+                "attribution": "{attribution14}",
+                "caption": "",
+                "images": [
+                  {
+                    "height": 2667,
+                    "url": "{img_url14_0}",
+                    "width": 2667,
+                    "heroFocalPoint": {
+                      "x": 1167,
+                      "y": 411
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url14_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 136,
+                      "y": 23
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 533,
+                    "url": "{img_url14_2}",
+                    "width": 533,
+                    "heroFocalPoint": {
+                      "x": 233,
+                      "y": 82
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          },
+          {
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description15}",
+              "byline": "{byline15}",
+              "headline": "{title15}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time15}"
+                },
+                "updated": {
+                  "utctime": "{updated_time15}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url15}",
+                "name": "{provider_name15}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJ8qnv&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "Meet the 'Super Agers' Who Are Out to Prove You're Only as Old as You Feel",
+                "attribution": "{attribution15}",
+                "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Meet the 'Super Agers' Who Are Out to Prove You're Only as Old as You Feel</p>",
+                "images": [
+                  {
+                    "height": 720,
+                    "url": "{img_url15_0}",
+                    "width": 1280,
+                    "heroFocalPoint": {
+                      "x": 591,
+                      "y": 202
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url15_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 143,
+                      "y": 42
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 144,
+                    "url": "{img_url15_2}",
+                    "width": 256,
+                    "heroFocalPoint": {
+                      "x": 118,
+                      "y": 40
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          },
+          {
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description16}",
+              "byline": "{byline16}",
+              "headline": "{title16}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time16}"
+                },
+                "updated": {
+                  "utctime": "{updated_time16}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url16}",
+                "name": "{provider_name16}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJ8GFF&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "",
+                "attribution": "{attribution16}",
+                "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">One soda per day can decrease your chances of getting pregnant</p>",
+                "images": [
+                  {
+                    "height": 2576,
+                    "url": "{img_url16_0}",
+                    "width": 3865,
+                    "heroFocalPoint": {
+                      "x": 2609,
+                      "y": 940
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url16_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 209,
+                      "y": 55
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 515,
+                    "url": "{img_url16_2}",
+                    "width": 773,
+                    "heroFocalPoint": {
+                      "x": 522,
+                      "y": 188
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          },
+          {
+            "templateClass": "C",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description17}",
+              "byline": "{byline17}",
+              "headline": "{title17}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time17}"
+                },
+                "updated": {
+                  "utctime": "{updated_time17}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url17}",
+                "name": "{provider_name17}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJ8w00&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "",
+                "attribution": "{attribution17}",
+                "caption": "",
+                "images": [
+                  {
+                    "height": 3000,
+                    "url": "{img_url17_0}",
+                    "width": 2400,
+                    "heroFocalPoint": {
+                      "x": 1033,
+                      "y": 1013
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url17_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 133,
+                      "y": 51
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 600,
+                    "url": "{img_url17_2}",
+                    "width": 480,
+                    "heroFocalPoint": {
+                      "x": 207,
+                      "y": 203
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          },
+          {
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description18}",
+              "byline": "{byline18}",
+              "headline": "{title18}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time18}"
+                },
+                "updated": {
+                  "utctime": "{updated_time18}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url18}",
+                "name": "{provider_name18}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJ6miz&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "a group of people in a room",
+                "attribution": "{attribution18}",
+                "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Hospital personnel wheel conjoined twins, Anna and Hope Richards, to surgery to separate the toddler girls on Jan. 13. The girls who were born in 2016 were conjoined at the chest and abdomen.</p>",
+                "images": [
+                  {
+                    "height": 1277,
+                    "url": "{img_url18_0}",
+                    "width": 1920,
+                    "heroFocalPoint": {
+                      "x": 771,
+                      "y": 669
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url18_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 124,
+                      "y": 79
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 255,
+                    "url": "{img_url18_2}",
+                    "width": 384,
+                    "heroFocalPoint": {
+                      "x": 154,
+                      "y": 134
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          },
+          {
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description19}",
+              "byline": "{byline19}",
+              "headline": "{title19}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time19}"
+                },
+                "updated": {
+                  "utctime": "{updated_time19}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url19}",
+                "name": "{provider_name19}"
+              }
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=BBJ5JR4&market=en-us",
+            "heroImage": {
+              "image": {
+                "altText": "a little girl posing for a picture",
+                "attribution": "{attribution19}",
+                "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">3-year old Alivia Viellieux, of Muncie, Indiana, died at home just days after being diagnosed with Influenza A</p>",
+                "images": [
+                  {
+                    "height": 720,
+                    "url": "{img_url19_0}",
+                    "width": 1152,
+                    "heroFocalPoint": {
+                      "x": 480,
+                      "y": 250
+                    },
+                    "name": "original"
+                  },
+                  {
+                    "height": 150,
+                    "url": "{img_url19_1}",
+                    "width": 310,
+                    "heroFocalPoint": {
+                      "x": 129,
+                      "y": 52
+                    },
+                    "name": "semanticZoom"
+                  },
+                  {
+                    "height": 144,
+                    "url": "{img_url19_2}",
+                    "width": 230,
+                    "heroFocalPoint": {
+                      "x": 96,
+                      "y": 50
+                    },
+                    "name": "lowRes"
+                  }
+                ]
+              },
+              "anchorPoint": "Middle",
+              "headerFont": "Light"
+            }
+          }
+        ],
+        "template": "Multiple_Stories_4"
+      },
+      "type": "EntityList",
+      "lastModified": {
+        "utctime": 132066871756005666
+      }
+    },
+    {
+      "entityList": {
+        "categoryName": "Fitness",
+        "collectionId": "HealthAndFitness_Fitness",
+        "entities": [
+          {
+            "image": {
+              "altText": "",
+              "attribution": "{attribution20}",
+              "caption": "",
+              "images": [
+                {
+                  "height": 521,
+                  "url": "{img_url20_0}",
+                  "width": 631,
+                  "heroFocalPoint": {
+                    "x": 373,
+                    "y": 129
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url20_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 183,
+                    "y": 37
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 104,
+                  "url": "{img_url20_2}",
+                  "width": 126,
+                  "heroFocalPoint": {
+                    "x": 75,
+                    "y": 26
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "I",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description20}",
+              "byline": "{byline20}",
+              "headline": "{title20}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time20}"
+                },
+                "updated": {
+                  "utctime": "{updated_time20}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url20}",
+                "name": "{provider_name20}"
+              },
+              "kicker": "Khloe Kardashian details the exercise regimen that has kept her a size 4 since welcoming True: 'I do a lot of metabolic circuit training'"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADOfQo&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "",
+              "attribution": "{attribution21}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Laurie Hernandez attends the premiere of Sony Pictures' \"Spider-Man Far From Home\" at TCL Chinese Theatre on June 26, 2019 in Hollywood, California.</p>",
+              "images": [
+                {
+                  "height": 3600,
+                  "url": "{img_url21_0}",
+                  "width": 2885,
+                  "heroFocalPoint": {
+                    "x": 1266,
+                    "y": 906
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url21_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 136,
+                    "y": 38
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 720,
+                  "url": "{img_url21_2}",
+                  "width": 577,
+                  "heroFocalPoint": {
+                    "x": 253,
+                    "y": 181
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "S",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description21}",
+              "byline": "{byline21}",
+              "headline": "{title21}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time21}"
+                },
+                "updated": {
+                  "utctime": "{updated_time21}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url21}",
+                "name": "{provider_name21}"
+              },
+              "kicker": "Olympic Gymnast Laurie Hernandez Shares Her Favorite HIIT Exercises to Do at Home"
+            },
+            "destination": "//application/view?entitytype=slideshow&pageId=AADNnoL&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "",
+              "attribution": "{attribution22}",
+              "caption": "",
+              "images": [
+                {
+                  "height": 884,
+                  "url": "{img_url22_0}",
+                  "width": 1325,
+                  "heroFocalPoint": {
+                    "x": 828,
+                    "y": 206
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url22_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 194,
+                    "y": 35
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 177,
+                  "url": "{img_url22_2}",
+                  "width": 265,
+                  "heroFocalPoint": {
+                    "x": 166,
+                    "y": 41
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description22}",
+              "byline": "{byline22}",
+              "headline": "{title22}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time22}"
+                },
+                "updated": {
+                  "utctime": "{updated_time22}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url22}",
+                "name": "{provider_name22}"
+              },
+              "kicker": "Is your workout routine missing this crucial step?"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADL0Gn&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "",
+              "attribution": "{attribution23}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Jason Ross was active before a motorcycle accident left him paralyzed. He overcame challenges to get back in the gym and complete a 5k obstacle course race.</p>",
+              "images": [
+                {
+                  "height": 632,
+                  "url": "{img_url23_0}",
+                  "width": 1200,
+                  "name": "original"
+                },
+                {
+                  "height": 126,
+                  "url": "{img_url23_1}",
+                  "width": 240,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "F",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description23}",
+              "byline": "{byline23}",
+              "headline": "{title23}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time23}"
+                },
+                "updated": {
+                  "utctime": "{updated_time23}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url23}",
+                "name": "{provider_name23}"
+              },
+              "kicker": "How This Man Got Back into the Gym After Being Paralyzed by a Motorcycle Accident"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADKJHb&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a person sitting on the ground",
+              "attribution": "{attribution24}",
+              "caption": "<p>Getting a strong core won't happen with hundreds of crunches. In fact, you should stop doing crunches because <a href=\"https://www.popsugar.com/fitness/Crunches-Bad-Your-Back-45022720\">they aren't good for your back</a>. If you want a strong core, you've got to focus on core stability and being able to activate all your core muscles properly throughout your day-to-day and during exercise. Core stability and strengthening exercises typically aren't the moves that will leave you shaking and dripping sweat, but they're essential to keep you moving at your best.</p>\n<p>To achieve stability and core strength, you should do a combination of anterior, posterior, lateral, and rotational core stability exercises. Anterior exercises work your deep core muscles like the <a href=\"https://www.popsugar.com/fitness/How-Use-Your-Transverse-Abdominis-43724732\">transversus abdominis</a>, which helps stabilize your lumbar spine (the lower back) and pelvis. An example of this would be a plank. These moves are necessary because they teach you how to avoid excessive arching of your lumbar spine.</p>\n<p>Posterior core stability does the opposite of anterior exercises and teaches you how to avoid excessive rounding of the lumbar spine. Dead lifts and bird dog are two great ways to strengthen your posterior core. Lateral exercises like a side plank keep you from having too much lateral flexion and tipping over. The last movements you should include in your workouts are rotary exercises like chops. These rotational exercises help you resist having too much rotation of the lumbar spine.</p>\n<p>Focusing on these four core groups will ensure that you're working all of your core, improve your core strength, and help you move more efficiently. Ahead, you'll find a list of core exercises I recommend you add to your workouts for a strong core. You don't need to do all of these moves in a single workout. Instead, try to include one exercise from each category into your workouts and you'll be good to go! </p>",
+              "images": [
+                {
+                  "height": 2048,
+                  "url": "{img_url24_0}",
+                  "width": 2048,
+                  "name": "original"
+                },
+                {
+                  "height": 410,
+                  "url": "{img_url24_1}",
+                  "width": 410,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "S",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description24}",
+              "byline": "{byline24}",
+              "headline": "{title24}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time24}"
+                },
+                "updated": {
+                  "utctime": "{updated_time24}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url24}",
+                "name": "{provider_name24}"
+              },
+              "kicker": "I'm a Trainer: If You Want a Stronger Core, These Are the 11 Exercises You Need to Do"
+            },
+            "destination": "//application/view?entitytype=slideshow&pageId=AADKPhl&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "Emily Skye et al. posing for the camera",
+              "attribution": "{attribution25}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">emily-skye-plyo-leg-workout</p>",
+              "images": [
+                {
+                  "height": 1244,
+                  "url": "{img_url25_0}",
+                  "width": 1244,
+                  "heroFocalPoint": {
+                    "x": 619,
+                    "y": 224
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url25_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 154,
+                    "y": 27
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 249,
+                  "url": "{img_url25_2}",
+                  "width": 249,
+                  "heroFocalPoint": {
+                    "x": 124,
+                    "y": 45
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "I",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description25}",
+              "byline": "{byline25}",
+              "headline": "{title25}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time25}"
+                },
+                "updated": {
+                  "utctime": "{updated_time25}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url25}",
+                "name": "{provider_name25}"
+              },
+              "kicker": "You Can Do This Plyometric Leg Workout from Emily Skye Practically Anywhere"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADKEUA&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a person holding a baseball bat",
+              "attribution": "{attribution26}",
+              "caption": "",
+              "images": [
+                {
+                  "height": 2000,
+                  "url": "{img_url26_0}",
+                  "width": 2667,
+                  "heroFocalPoint": {
+                    "x": 1374,
+                    "y": 1102
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url26_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 160,
+                    "y": 83
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 400,
+                  "url": "{img_url26_2}",
+                  "width": 533,
+                  "heroFocalPoint": {
+                    "x": 275,
+                    "y": 220
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description26}",
+              "byline": "{byline26}",
+              "headline": "{title26}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time26}"
+                },
+                "updated": {
+                  "utctime": "{updated_time26}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url26}",
+                "name": "{provider_name26}"
+              },
+              "kicker": "Signs that you are working out too hard in the gym"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADKk44&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "",
+              "attribution": "{attribution27}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Wooden-Indian-Clubs</p>",
+              "images": [
+                {
+                  "height": 614,
+                  "url": "{img_url27_0}",
+                  "width": 1109,
+                  "name": "original"
+                },
+                {
+                  "height": 123,
+                  "url": "{img_url27_1}",
+                  "width": 222,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description27}",
+              "byline": "{byline27}",
+              "headline": "{title27}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time27}"
+                },
+                "updated": {
+                  "utctime": "{updated_time27}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url27}",
+                "name": "{provider_name27}"
+              },
+              "kicker": "This Centuries-Old Exercise Equipment Is Making a Comeback"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADKywV&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a person swimming in the water",
+              "attribution": "{attribution28}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Elizabeth Hurley is 54 years old and shared a video of herself floating in a pool in a tiny blue bikini. She looks stunning promoting Elizabeth Hurley Beach.</p>",
+              "images": [
+                {
+                  "height": 443,
+                  "url": "{img_url28_0}",
+                  "width": 841,
+                  "name": "original"
+                },
+                {
+                  "height": 89,
+                  "url": "{img_url28_1}",
+                  "width": 168,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "F",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description28}",
+              "byline": "{byline28}",
+              "headline": "{title28}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time28}"
+                },
+                "updated": {
+                  "utctime": "{updated_time28}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url28}",
+                "name": "{provider_name28}"
+              },
+              "kicker": "Elizabeth Hurley Just Posted Another Video Proving That Her Body Gets Better With Age"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADH3en&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a woman standing in front of a fence",
+              "attribution": "{attribution29}",
+              "caption": "",
+              "images": [
+                {
+                  "height": 1440,
+                  "url": "{img_url29_0}",
+                  "width": 1920,
+                  "heroFocalPoint": {
+                    "x": 983,
+                    "y": 245
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url29_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 159,
+                    "y": 26
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 288,
+                  "url": "{img_url29_2}",
+                  "width": 384,
+                  "heroFocalPoint": {
+                    "x": 197,
+                    "y": 49
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description29}",
+              "byline": "{byline29}",
+              "headline": "{title29}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time29}"
+                },
+                "updated": {
+                  "utctime": "{updated_time29}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url29}",
+                "name": "{provider_name29}"
+              },
+              "kicker": "5 things I learned when I cut my body fat in half in 6 months but kept my muscle"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADyxFU&market=en-us"
+          }
+        ]
+      },
+      "type": "EntityList",
+      "lastModified": {
+        "utctime": 132066871756318156
+      }
+    },
+    {
+      "entityList": {
+        "categoryName": "Nutrition",
+        "collectionId": "HealthAndFitness_Nutrition",
+        "entities": [
+          {
+            "image": {
+              "altText": "a plate of food on a table",
+              "attribution": "{attribution30}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Adopting a vegan diet can be challenging, but follow these simple nutritionist-approved tips to learn how to go vegan, successfully.</p>",
+              "images": [
+                {
+                  "height": 632,
+                  "url": "{img_url30_0}",
+                  "width": 1200,
+                  "name": "original"
+                },
+                {
+                  "height": 126,
+                  "url": "{img_url30_1}",
+                  "width": 240,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "F",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description30}",
+              "byline": "{byline30}",
+              "headline": "{title30}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time30}"
+                },
+                "updated": {
+                  "utctime": "{updated_time30}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url30}",
+                "name": "{provider_name30}"
+              },
+              "kicker": "You Might Not Want To Switch To A Vegan Diet Overnight"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADKDck&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a table topped with different types of food",
+              "attribution": "{attribution31}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">july 4 fruit kabob</p>",
+              "images": [
+                {
+                  "height": 580,
+                  "url": "{img_url31_0}",
+                  "width": 870,
+                  "heroFocalPoint": {
+                    "x": 396,
+                    "y": 248
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url31_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 141,
+                    "y": 64
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 116,
+                  "url": "{img_url31_2}",
+                  "width": 174,
+                  "heroFocalPoint": {
+                    "x": 79,
+                    "y": 50
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description31}",
+              "byline": "{byline31}",
+              "headline": "{title31}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time31}"
+                },
+                "updated": {
+                  "utctime": "{updated_time31}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url31}",
+                "name": "{provider_name31}"
+              },
+              "kicker": "God bless America and a reason to eat these yummy pies."
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADNG6p&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a woman smiling for the camera",
+              "attribution": "{attribution32}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Britney Spears Shares the Foods She Says Helped Her Drop Weight She'd 'Been Wanting to Lose'</p>",
+              "images": [
+                {
+                  "height": 632,
+                  "url": "{img_url32_0}",
+                  "width": 1200,
+                  "name": "original"
+                },
+                {
+                  "height": 126,
+                  "url": "{img_url32_1}",
+                  "width": 240,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "F",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description32}",
+              "byline": "{byline32}",
+              "headline": "{title32}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time32}"
+                },
+                "updated": {
+                  "utctime": "{updated_time32}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url32}",
+                "name": "{provider_name32}"
+              },
+              "kicker": "Britney Spears Shares the Foods She Says Helped Her Drop Weight She'd 'Been Wanting to Lose'"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADNPVm&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a hand holding a piece of metal pan",
+              "attribution": "{attribution33}",
+              "caption": "",
+              "images": [
+                {
+                  "height": 447,
+                  "url": "{img_url33_0}",
+                  "width": 670,
+                  "heroFocalPoint": {
+                    "x": 371,
+                    "y": 190
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url33_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 172,
+                    "y": 64
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 89,
+                  "url": "{img_url33_2}",
+                  "width": 134,
+                  "heroFocalPoint": {
+                    "x": 74,
+                    "y": 38
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description33}",
+              "byline": "{byline33}",
+              "headline": "{title33}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time33}"
+                },
+                "updated": {
+                  "utctime": "{updated_time33}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url33}",
+                "name": "{provider_name33}"
+              },
+              "kicker": "Salmonella & Foodborne Illnesses Are Spiking: Here's How to Protect Yourself"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADL3aF&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a close up of a piece of bread",
+              "attribution": "{attribution34}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">This review of Wilde Brand Thin &amp; Crispy Chicken Chips asks a dietitian if they're healthy and then lists a taste test to determine if the BBQ flavor is good.</p>",
+              "images": [
+                {
+                  "height": 632,
+                  "url": "{img_url34_0}",
+                  "width": 1200,
+                  "name": "original"
+                },
+                {
+                  "height": 126,
+                  "url": "{img_url34_1}",
+                  "width": 240,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "F",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description34}",
+              "byline": "{byline34}",
+              "headline": "{title34}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time34}"
+                },
+                "updated": {
+                  "utctime": "{updated_time34}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url34}",
+                "name": "{provider_name34}"
+              },
+              "kicker": "These Chips Are Made Out of Chicken. Does That Mean They’re Healthy?"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADKKVf&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a building that has a sign on the side of a road",
+              "attribution": "{attribution35}",
+              "caption": "<p>Forget variety-cheeseburgers are the spice of life.</p><p>It might sound counterintuitive to eat at Wendy’s when you’re trying to eat healthier, but tons of fast-food joints are stepping up their game when it comes to nutritious meals. From guac-topped salads to bite-sized burgers to-wait for it-Frosties (!), these RD-approved orders make a case for swapping your sad desk salad for a delicious bite at Wendy’s.</p>",
+              "images": [
+                {
+                  "height": 1640,
+                  "url": "{img_url35_0}",
+                  "width": 1828,
+                  "heroFocalPoint": {
+                    "x": 976,
+                    "y": 1006
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url35_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 166,
+                    "y": 92
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 328,
+                  "url": "{img_url35_2}",
+                  "width": 366,
+                  "heroFocalPoint": {
+                    "x": 195,
+                    "y": 201
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "S",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description35}",
+              "byline": "{byline35}",
+              "headline": "{title35}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time35}"
+                },
+                "updated": {
+                  "utctime": "{updated_time35}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url35}",
+                "name": "{provider_name35}"
+              },
+              "kicker": "The 14 Healthiest Foods At Wendy's, According To Nutritionists"
+            },
+            "destination": "//application/view?entitytype=slideshow&pageId=AADKwiu&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "This Feb. 22, 208 photo provided by Orange County Public Schools shows a coffee stand at Cypres Creek High School in Orlando, Fla. Orange County schools did not receive dairy industry grants for the coffee bars, but the local dairy council provided chalkboard-style signs and menus. (Orange County Public Schools via AP)",
+              "attribution": "{attribution36}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">This Feb. 22, 208 photo provided by Orange County Public Schools shows a coffee stand at Cypres Creek High School in Orlando, Fla. Orange County schools did not receive dairy industry grants for the coffee bars, but the local dairy council provided chalkboard-style signs and menus. (Orange County Public Schools via AP)</p>",
+              "images": [
+                {
+                  "height": 2552,
+                  "url": "{img_url36_0}",
+                  "width": 3828,
+                  "heroFocalPoint": {
+                    "x": 1716,
+                    "y": 1059
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url36_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 139,
+                    "y": 62
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 510,
+                  "url": "{img_url36_2}",
+                  "width": 766,
+                  "heroFocalPoint": {
+                    "x": 343,
+                    "y": 212
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description36}",
+              "byline": "{byline36}",
+              "headline": "{title36}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time36}"
+                },
+                "updated": {
+                  "utctime": "{updated_time36}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url36}",
+                "name": "{provider_name36}"
+              },
+              "kicker": "Coffee bars are popping in high schools, and not just because students want to cram for tests"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADKzh3&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a close up of a slice of pizza",
+              "attribution": "{attribution37}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">If you feel hungry all the time, it could be more about emotions than food, says Susan Albers, PhD, a mindful eating expert and author of Hanger Management.</p>",
+              "images": [
+                {
+                  "height": 632,
+                  "url": "{img_url37_0}",
+                  "width": 1200,
+                  "name": "original"
+                },
+                {
+                  "height": 126,
+                  "url": "{img_url37_1}",
+                  "width": 240,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "F",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description37}",
+              "byline": "{byline37}",
+              "headline": "{title37}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time37}"
+                },
+                "updated": {
+                  "utctime": "{updated_time37}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url37}",
+                "name": "{provider_name37}"
+              },
+              "kicker": "This Is Why You’re Always Hungry (Even After You Eat)"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADHLgt&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "",
+              "attribution": "{attribution38}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Icecream ball</p>",
+              "images": [
+                {
+                  "height": 1066,
+                  "url": "{img_url38_0}",
+                  "width": 1600,
+                  "heroFocalPoint": {
+                    "x": 619,
+                    "y": 549
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url38_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 120,
+                    "y": 77
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 213,
+                  "url": "{img_url38_2}",
+                  "width": 320,
+                  "heroFocalPoint": {
+                    "x": 124,
+                    "y": 110
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description38}",
+              "byline": "{byline38}",
+              "headline": "{title38}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time38}"
+                },
+                "updated": {
+                  "utctime": "{updated_time38}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url38}",
+                "name": "{provider_name38}"
+              },
+              "kicker": "The Healthiest Ice Creams and Frozen Treats, According to Nutritionists"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADGHyw&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a plate of food with broccoli",
+              "attribution": "{attribution39}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Grilled chicken and rice salad bowl</p>",
+              "images": [
+                {
+                  "height": 1200,
+                  "url": "{img_url39_0}",
+                  "width": 1200,
+                  "heroFocalPoint": {
+                    "x": 587,
+                    "y": 613
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url39_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 152,
+                    "y": 77
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 240,
+                  "url": "{img_url39_2}",
+                  "width": 240,
+                  "heroFocalPoint": {
+                    "x": 117,
+                    "y": 123
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "I",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description39}",
+              "byline": "{byline39}",
+              "headline": "{title39}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time39}"
+                },
+                "updated": {
+                  "utctime": "{updated_time39}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url39}",
+                "name": "{provider_name39}"
+              },
+              "kicker": "Thinking of Going Low Carb to Drop Weight? Read This First."
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADzmaD&market=en-us"
+          }
+        ]
+      },
+      "type": "EntityList",
+      "lastModified": {
+        "utctime": 132066871756474674
+      }
+    },
+    {
+      "entityList": {
+        "categoryName": "Medical",
+        "collectionId": "HealthAndFitness_Medical",
+        "entities": [
+          {
+            "image": {
+              "altText": "a woman standing in a room with a bed and smiling at the camera",
+              "attribution": "{attribution40}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">shutterstock_590365949</p>",
+              "images": [
+                {
+                  "height": 1600,
+                  "url": "{img_url40_0}",
+                  "width": 2400,
+                  "heroFocalPoint": {
+                    "x": 875,
+                    "y": 784
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url40_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 113,
+                    "y": 74
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 320,
+                  "url": "{img_url40_2}",
+                  "width": 480,
+                  "heroFocalPoint": {
+                    "x": 175,
+                    "y": 157
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description40}",
+              "byline": "{byline40}",
+              "headline": "{title40}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time40}"
+                },
+                "updated": {
+                  "utctime": "{updated_time40}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url40}",
+                "name": "{provider_name40}"
+              },
+              "kicker": "Is July Really the Most Dangerous Month to Go to the Hospital?"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADObLY&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a man talking on a cell phone",
+              "attribution": "{attribution41}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">The habit of rubbing your eyes when you're tired can raise your risk for some serious eye problems. Find out how to get relief without rubbing your eyes.</p>",
+              "images": [
+                {
+                  "height": 745,
+                  "url": "{img_url41_0}",
+                  "width": 1414,
+                  "name": "original"
+                },
+                {
+                  "height": 149,
+                  "url": "{img_url41_1}",
+                  "width": 283,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "F",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description41}",
+              "byline": "{byline41}",
+              "headline": "{title41}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time41}"
+                },
+                "updated": {
+                  "utctime": "{updated_time41}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url41}",
+                "name": "{provider_name41}"
+              },
+              "kicker": "The Surprisingly Serious Problem with Rubbing Your Eyes"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADNydo&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a close up of a woman",
+              "attribution": "{attribution42}",
+              "caption": "",
+              "images": [
+                {
+                  "height": 2049,
+                  "url": "{img_url42_0}",
+                  "width": 2732,
+                  "heroFocalPoint": {
+                    "x": 997,
+                    "y": 569
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url42_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 113,
+                    "y": 42
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 410,
+                  "url": "{img_url42_2}",
+                  "width": 546,
+                  "heroFocalPoint": {
+                    "x": 199,
+                    "y": 114
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description42}",
+              "byline": "{byline42}",
+              "headline": "{title42}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time42}"
+                },
+                "updated": {
+                  "utctime": "{updated_time42}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url42}",
+                "name": "{provider_name42}"
+              },
+              "kicker": "A list of common skin bumps and signs they could be dangerous"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADKqGB&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "",
+              "attribution": "{attribution43}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Refinery29</p>",
+              "images": [
+                {
+                  "height": 900,
+                  "url": "{img_url43_0}",
+                  "width": 1200,
+                  "name": "original"
+                },
+                {
+                  "height": 180,
+                  "url": "{img_url43_1}",
+                  "width": 240,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description43}",
+              "byline": "{byline43}",
+              "headline": "{title43}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time43}"
+                },
+                "updated": {
+                  "utctime": "{updated_time43}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url43}",
+                "name": "{provider_name43}"
+              },
+              "kicker": "You Don’t Get Pregnant Immediately After Sex — Here’s When It Really Happens"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADNMEt&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a person standing in front of a store",
+              "attribution": "{attribution44}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">LaurenMarathonRegistration-Courtesy Lauren Barnathan</p>",
+              "images": [
+                {
+                  "height": 2126,
+                  "url": "{img_url44_0}",
+                  "width": 3175,
+                  "heroFocalPoint": {
+                    "x": 1467,
+                    "y": 615
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url44_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 143,
+                    "y": 43
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 425,
+                  "url": "{img_url44_2}",
+                  "width": 635,
+                  "heroFocalPoint": {
+                    "x": 293,
+                    "y": 123
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description44}",
+              "byline": "{byline44}",
+              "headline": "{title44}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time44}"
+                },
+                "updated": {
+                  "utctime": "{updated_time44}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url44}",
+                "name": "{provider_name44}"
+              },
+              "kicker": "My “Vision Trouble” Turned Out to Be a Sign of Stroke—But I Ignored It"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADLVvh&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a boy wearing a hat",
+              "attribution": "{attribution45}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">Rosie Quinn and her sister Caroline show off their \"Coming Up Rosies\" head scarves. Rosie and her mom created them after Rosie was diagnosed with alopecia.</p>",
+              "images": [
+                {
+                  "height": 1264,
+                  "url": "{img_url45_0}",
+                  "width": 2400,
+                  "name": "original"
+                },
+                {
+                  "height": 253,
+                  "url": "{img_url45_1}",
+                  "width": 480,
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "F",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description45}",
+              "byline": "{byline45}",
+              "headline": "{title45}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time45}"
+                },
+                "updated": {
+                  "utctime": "{updated_time45}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url45}",
+                "name": "{provider_name45}"
+              },
+              "kicker": "8-year-old girl with alopecia makes scarves to cheer up other bald kids"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADKYRR&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "fireworks in the night sky",
+              "attribution": "{attribution46}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">ambulancewtihfireworks(2)</p>",
+              "images": [
+                {
+                  "height": 1536,
+                  "url": "{img_url46_0}",
+                  "width": 2732,
+                  "heroFocalPoint": {
+                    "x": 1571,
+                    "y": 902
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url46_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 178,
+                    "y": 88
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 307,
+                  "url": "{img_url46_2}",
+                  "width": 546,
+                  "heroFocalPoint": {
+                    "x": 314,
+                    "y": 180
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description46}",
+              "byline": "{byline46}",
+              "headline": "{title46}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time46}"
+                },
+                "updated": {
+                  "utctime": "{updated_time46}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url46}",
+                "name": "{provider_name46}"
+              },
+              "kicker": "4 Firework Injuries Hospitals See the Most"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADymQn&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "Claudia Coulter standing in front of a mirror posing for the camera",
+              "attribution": "{attribution47}",
+              "caption": "<p xmlns=\"http://www.w3.org/1999/xhtml\">When it comes to your health, staying informed is key. In their own words, here are 16 medical tips that doctors and nurses of <a href=\"https://www.reddit.com/r/AskReddit/comments/6ztnuy/doctors_and_medical_professionals_of_reddit_what/\">Reddit</a> believe everyone would be better off knowing: \"Nurse here. If you're an alcoholic that's admitted to the hospital, don't lie about how much you drink. There are drugs we can give you to take the edge off of withdrawals. It's safer for you and safer for us. We're not judging you; we have safety in mind.\" \"Just don't lie to us,\" adds another medical professional. \"We don't judge you...Remember always, we've seen something far, far worse.\"</p>",
+              "images": [
+                {
+                  "height": 1600,
+                  "url": "{img_url47_0}",
+                  "width": 2400,
+                  "heroFocalPoint": {
+                    "x": 824,
+                    "y": 812
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url47_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 106,
+                    "y": 76
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 320,
+                  "url": "{img_url47_2}",
+                  "width": 480,
+                  "heroFocalPoint": {
+                    "x": 165,
+                    "y": 162
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "S",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description47}",
+              "byline": "{byline47}",
+              "headline": "{title47}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time47}"
+                },
+                "updated": {
+                  "utctime": "{updated_time47}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url47}",
+                "name": "{provider_name47}"
+              },
+              "kicker": "Doctors and Nurses Reveal the Medical Facts Everyone Should Know"
+            },
+            "destination": "//application/view?entitytype=slideshow&pageId=AADysWM&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "",
+              "attribution": "{attribution48}",
+              "caption": "",
+              "images": [
+                {
+                  "height": 768,
+                  "url": "{img_url48_0}",
+                  "width": 1366,
+                  "heroFocalPoint": {
+                    "x": 920,
+                    "y": 387
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url48_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 209,
+                    "y": 76
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 154,
+                  "url": "{img_url48_2}",
+                  "width": 273,
+                  "heroFocalPoint": {
+                    "x": 184,
+                    "y": 77
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description48}",
+              "byline": "{byline48}",
+              "headline": "{title48}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time48}"
+                },
+                "updated": {
+                  "utctime": "{updated_time48}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url48}",
+                "name": "{provider_name48}"
+              },
+              "kicker": "Hackers Pose Serious Danger to People Wearing Medical Devices"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADH3FE&market=en-us"
+          },
+          {
+            "image": {
+              "altText": "a drawing of a person",
+              "attribution": "{attribution49}",
+              "caption": "",
+              "images": [
+                {
+                  "height": 768,
+                  "url": "{img_url49_0}",
+                  "width": 1366,
+                  "heroFocalPoint": {
+                    "x": 694,
+                    "y": 342
+                  },
+                  "name": "original"
+                },
+                {
+                  "height": 150,
+                  "url": "{img_url49_1}",
+                  "width": 310,
+                  "heroFocalPoint": {
+                    "x": 157,
+                    "y": 67
+                  },
+                  "name": "semanticZoom"
+                },
+                {
+                  "height": 154,
+                  "url": "{img_url49_2}",
+                  "width": 273,
+                  "heroFocalPoint": {
+                    "x": 139,
+                    "y": 68
+                  },
+                  "name": "lowRes"
+                }
+              ]
+            },
+            "templateClass": "A",
+            "entityType": "Entity",
+            "paywallState": "Free",
+            "content": {
+              "abstract": "{description49}",
+              "byline": "{byline49}",
+              "headline": "{title49}",
+              "publicationDate": {
+                "published": {
+                  "utctime": "{published_time49}"
+                },
+                "updated": {
+                  "utctime": "{updated_time49}"
+                }
+              },
+              "source": {
+                "favicon": "{provider_favicon_url49}",
+                "name": "{provider_name49}"
+              },
+              "kicker": "Health groups push for warning labels on alcohol to include cancer"
+            },
+            "destination": "//application/view?entitytype=article&pageId=AAnTXz&contentId=AADzrDh&market=en-us"
+          }
+        ]
+      },
+      "type": "EntityList",
+      "lastModified": {
+        "utctime": 132066871756630717
+      }
+    },
+    {
+      "entityList": {
+        "categoryName": "News",
+        "collectionId": "HealthAndFitness_News",
+        "entities": []
+      },
+      "type": "EntityList",
+      "lastModified": {
+        "utctime": 132066871756630717
+      }
+    }
+  ],
+  "version": 1,
+  "adsData": {
+    "articleReaderAds": [
+      {
+        "height": 250,
+        "id": "134030",
+        "type": "tile",
+        "width": 300,
+        "adTags": []
+      },
+      {
+        "height": 600,
+        "id": "134031",
+        "type": "thin",
+        "width": 300,
+        "adTags": []
+      }
+    ],
+    "clusterAds": [
+      {
+        "adClusterId": "HNF_Search_L2",
+        "adClusterPosition": 8,
+        "adUnit": {
+          "height": 600,
+          "id": "149264",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      },
+      {
+        "adClusterId": "HNF_Search_L1",
+        "adClusterPosition": 8,
+        "adUnit": {
+          "height": 600,
+          "id": "149264",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      },
+      {
+        "adClusterId": "HNF_Food_Entity",
+        "adClusterPosition": 4,
+        "adUnit": {
+          "height": 600,
+          "id": "149259",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      },
+      {
+        "adClusterId": "HNF_Condition_Entity",
+        "adClusterPosition": 4,
+        "adUnit": {
+          "height": 600,
+          "id": "149262",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      },
+      {
+        "adClusterId": "HNF_Procedures_Entity",
+        "adClusterPosition": 2,
+        "adUnit": {
+          "height": 600,
+          "id": "149263",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      },
+      {
+        "adClusterId": "HNF_Nutrition_Entity",
+        "adClusterPosition": 4,
+        "adUnit": {
+          "height": 600,
+          "id": "149258",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      },
+      {
+        "adClusterId": "HNF_Exercise_Entity",
+        "adClusterPosition": 4,
+        "adUnit": {
+          "height": 600,
+          "id": "149255",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      },
+      {
+        "adClusterId": "HNF_Workout_Entity",
+        "adClusterPosition": 5,
+        "adUnit": {
+          "height": 600,
+          "id": "149253",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      },
+      {
+        "adClusterId": "HNF_Home",
+        "adClusterPosition": 6,
+        "adUnit": {
+          "height": 600,
+          "id": "149252",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      },
+      {
+        "adClusterId": "HNF_Home",
+        "adClusterPosition": 4,
+        "adUnit": {
+          "height": 600,
+          "id": "149251",
+          "type": "thin",
+          "width": 300,
+          "adTags": []
+        },
+        "clusterLevel": "Main"
+      }
+    ]
+  },
+  "lastModified": {
+    "utctime": 132066871756630717
+  }
+}

@@ -1,0 +1,8 @@
+flask
+requests
+deep-translator
+beautifulsoup4
+matplotlib
+pandas
+feedparser
+lxml

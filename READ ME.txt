@@ -1,0 +1,38 @@
+Retiled - when life gives you live tiles, a barely documented api from microsoft, msn apps that were deperecated for 6 years,python  and an working copy of windows 8.1; you just smash them together to make one hell of an python script to run in all installs
+
+api keys are from microsoft,not mine. the api is entirely undocumented and barely documented for public use (just for the sake of making this era accurate) 
+
+this also uses accuweathers business grade api key which is NOT  mine too
+
+This version uses actual MSN apis from the website,i have tested this in 8.1,win10 9926 and later versions of windows 10 so it works just fine (10 and 11 HAS TO USE BING OR MSN SYSTEM APPS 
+
+# PLANNED VERSIONS TO USE RETILED
+8400
+8250 
+
+# IF YOU REPORT ANY ERRORS LET ME KNOW ON DISCORD OR REDDIT UNDER THE NAME migbrunluz and migbrunluz2 (only reddit)
+
+THIS RETILED BUILD IS ONLY AN BETA 
+
+EXPECT BUGS,MISSING ROUTES OR BROKEN FEATURES
+
+
+# IF UI DOESNT WORK FOLLOW THIS METHOD (OPTIONAL IF ALREADY DONE BEFORE)
+
+1. INSTALL FIDDLER CLASSIC VIA https://fiddler.en.uptodown.com/windows/download/1634450
+
+(step 2 and 4 is from telerik's website but edited to fit with this method)
+
+2.Launch the EnableLoopback Utility by clicking the Win8 Config button.
+
+3. Check all boxes for each application that will send traffic to Fiddler Classic. This requires Administrator privileges.
+
+voila! now you got all bing apps using both ui and live tile at the same time 
+
+ 
+
+
+
+
+
+
