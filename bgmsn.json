@@ -1,6 +1,6 @@
 {
-    "imgBase": "http://appexeaprodweather.blob.core.windows.net/img",
-    "cssBase": "http://appexeaprodweather.blob.core.windows.net/css",
+    "imgBase": "https://retiledforeightpointone.up.railway.app/img",
+    "cssBase": "https://retiledforeightpointone.up.railway.app/css",
     "imgs": {
         "5": {
             "BW_HERO": {
@@ -9,7 +9,7 @@
                 "pap": "anchorMiddle",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Anthony Redpath/Corbis © Sanne Lodahl. http/www.sannelodahl.dk/Getty images",
+                "attr": "Â© Anthony Redpath/Corbis Â© Sanne Lodahl. http/www.sannelodahl.dk/Getty images",
                 "thm": "/big/default/RainSnowNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "RainSnowNightTheme"
@@ -30,7 +30,7 @@
                 "pap": "anchorMiddle",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Hornbil Images/Alamy",
+                "attr": "Â© Hornbil Images/Alamy",
                 "thm": "/big/default/LightShowersDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "LightShowersDayTheme"
@@ -51,7 +51,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Jill Ferry/Flickr RF/Getty Images",
+                "attr": "Â© Jill Ferry/Flickr RF/Getty Images",
                 "thm": "/big/default/RainNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "RainNightTheme"
@@ -72,7 +72,7 @@
                 "pap": "anchorMiddle",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Krischel/mauritius images",
+                "attr": "Â© Krischel/mauritius images",
                 "thm": "/big/default/BlowingSnowNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "BlowingSnowNightTheme"
@@ -93,7 +93,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© John Koinberg/Flickr",
+                "attr": "Â© John Koinberg/Flickr",
                 "thm": "/big/default/FreezingRainNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "FreezingRainNightTheme"
@@ -114,7 +114,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© peter zelei/Vetta",
+                "attr": "Â© peter zelei/Vetta",
                 "thm": "/big/default/FogDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "FogDayTheme"
@@ -135,7 +135,7 @@
                 "pap": "anchorMiddle",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Biddiboo/Photographer\u0027s Choice/Getty Images",
+                "attr": "Â© Biddiboo/Photographer\u0027s Choice/Getty Images",
                 "thm": "/big/default/WindyDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "WindyDayTheme"
@@ -196,7 +196,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Ingram Publishing/Jupiterimages",
+                "attr": "Â© Ingram Publishing/Jupiterimages",
                 "thm": "/big/default/PartlyCloudyDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "PartlyCloudyDayTheme"
@@ -217,7 +217,7 @@
                 "pap": "anchorMiddle",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Radius Images/Getty Images \n © James French/Photographer\u0027s Choice/Getty Images \n © Tetra Images/Getty Images",
+                "attr": "Â© Radius Images/Getty Images \n Â© James French/Photographer\u0027s Choice/Getty Images \n Â© Tetra Images/Getty Images",
                 "thm": "/big/default/ClearDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "ClearDayTheme"
@@ -238,7 +238,7 @@
                 "pap": "anchorRight",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Ian Evans/Alamy",
+                "attr": "Â© Ian Evans/Alamy",
                 "thm": "/big/default/BlizzardTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "BlizzardTheme"
@@ -259,7 +259,7 @@
                 "pap": "anchorMiddle",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Stephen Mallon/Photonica/Getty Images",
+                "attr": "Â© Stephen Mallon/Photonica/Getty Images",
                 "thm": "/big/default/DefaultTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "DefaultTheme"
@@ -284,7 +284,7 @@
                 },
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Julie Fletcher/ Flickr",
+                "attr": "Â© Julie Fletcher/ Flickr",
                 "thm": "/big/default/ThunderstormsDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "ThunderstormsDayTheme"
@@ -305,7 +305,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Lionel Brown/The Image Bank/Getty Images",
+                "attr": "Â© Lionel Brown/The Image Bank/Getty Images",
                 "thm": "/big/default/ThunderstormsNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "ThunderstormsNightTheme"
@@ -326,7 +326,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Moaan/Flickr",
+                "attr": "Â© Moaan/Flickr",
                 "thm": "/big/default/RainSnowDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "RainSnowDayTheme"
@@ -347,7 +347,7 @@
                 "pap": "anchorRight",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Ekaterina Nosenko/Flickr/Getty Images \n © Anthony Redpath/Corbis",
+                "attr": "Â© Ekaterina Nosenko/Flickr/Getty Images \n Â© Anthony Redpath/Corbis",
                 "thm": "/big/default/LightShowersNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "LightShowersNightTheme"
@@ -368,7 +368,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Luciano Gaudenzio/SIME/4Corners Images \n © Charles Briscoe-Knight/Photographer\u0027s Choice RF/Getty Images",
+                "attr": "Â© Luciano Gaudenzio/SIME/4Corners Images \n Â© Charles Briscoe-Knight/Photographer\u0027s Choice RF/Getty Images",
                 "thm": "/big/default/DrizzleDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "DrizzleDayTheme"
@@ -389,7 +389,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Images by Christina Kilgour/Flickr Open",
+                "attr": "Â© Images by Christina Kilgour/Flickr Open",
                 "thm": "/big/default/DrizzleNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "DrizzleNightTheme"
@@ -410,7 +410,7 @@
                 "pap": "anchorRight",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Silvia Sala/Flickr",
+                "attr": "Â© Silvia Sala/Flickr",
                 "thm": "/big/default/RainDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "RainDayTheme"
@@ -431,7 +431,7 @@
                 "pap": "anchorMiddle",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Datacraft Co Ltd",
+                "attr": "Â© Datacraft Co Ltd",
                 "thm": "/big/default/BlowingSnowDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "BlowingSnowDayTheme"
@@ -452,7 +452,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Alan Majchrowicz/The Image Bank",
+                "attr": "Â© Alan Majchrowicz/The Image Bank",
                 "thm": "/big/default/FreezingRainDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "FreezingRainDayTheme"
@@ -473,7 +473,7 @@
                 "pap": "anchorRight",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Martin Harvey/Peter Arnold",
+                "attr": "Â© Martin Harvey/Peter Arnold",
                 "thm": "/big/default/DustCloudDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "DustCloudDayTheme"
@@ -494,7 +494,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Roger Coulam/Oxford Scientific",
+                "attr": "Â© Roger Coulam/Oxford Scientific",
                 "thm": "/big/default/DustCloudNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "DustCloudNightTheme"
@@ -535,7 +535,7 @@
                 "pap": "anchorMiddle",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Elin Enger/Flickr/Getty Images",
+                "attr": "Â© Elin Enger/Flickr/Getty Images",
                 "thm": "/big/default/FogNeutralTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "FogNeutralTheme"
@@ -556,7 +556,7 @@
                 "pap": "anchorLeft",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Philip Schermeister/National Geographic",
+                "attr": "Â© Philip Schermeister/National Geographic",
                 "thm": "/big/default/WindyNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "WindyNightTheme"
@@ -577,7 +577,7 @@
                 "pap": "anchorMiddle",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Trevor Mein/Riser/Getty Images",
+                "attr": "Â© Trevor Mein/Riser/Getty Images",
                 "thm": "/big/default/CloudyDayTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "CloudyDayTheme"
@@ -638,7 +638,7 @@
                 "pap": "anchorRight",
                 "h": 1366,
                 "w": 2117,
-                "attr": "© Patrick Eden/Alamy",
+                "attr": "Â© Patrick Eden/Alamy",
                 "thm": "/big/default/ClearNightTheme.css",
                 "thmTyp": "darkTheme",
                 "thmCls": "ClearNightTheme"
@@ -653,4 +653,5 @@
             }
         }
     }
+
 }
